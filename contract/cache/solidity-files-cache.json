@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\ankus\\OneDrive\\Desktop\\base-promptvault-demo\\contract\\contracts\\PromptVault.sol": {
+      "lastModificationDate": 1759733523686,
+      "contentHash": "bd99c81727ff19f5b42c60465e72da0b",
+      "sourceName": "contracts/PromptVault.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "PromptVault"
+      ]
+    }
+  }
+}
